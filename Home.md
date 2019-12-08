@@ -6,10 +6,12 @@
 `android:enabled="true"`
 `android:exported="false"`
 `android:process=":white" />`
-## 添加自定义Service类，继承Service：
+
+##添加自定义Service类，继承Service：
 `class AlertService : Service(){`
     `override fun onStartCommand(intent: Intent, flags: Int, startId: Int): Int {}`
 `}`
+
 ##启动service
 ` val whiteIntent = Intent(applicationContext, AlertService::class.java)`
         `startService(whiteIntent)`
